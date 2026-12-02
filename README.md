@@ -1,6 +1,9 @@
 # Homebrew tap for Pick Me
 
+Homebrew 7 and later require trusting a third-party tap before its formulae will load:
+
 ```sh
+brew trust mseptirymen/tap
 brew install mseptirymen/tap/pick-me
 ```
 
